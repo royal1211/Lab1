@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="lab1_2"/>
+        <attribute name="authors" value="royal"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-28 08:05:45 PM"/>
+        <attribute name="created" value="cm95YWw7REVTS1RPUC1VSFRHSE5OOzIwMjYtMDktMjg7MDc6NDA6NDMgUE07Mjk2NQ=="/>
+        <attribute name="edited" value="cm95YWw7REVTS1RPUC1VSFRHSE5OOzIwMjYtMDktMjg7MDg6MDU6NDUgUE07MTszMDc3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, m, i, j" type="Integer" array="False" size=""/>
+            <output expression="&quot;setr sayini daxil edin&quot;" newline="True"/>
+            <input variable="M"/>
+            <output expression="&quot;sutun sayi daxil edin&quot;" newline="True"/>
+            <input variable="N"/>
+            <declare name="A, B, C" type="Integer" array="True" size="100"/>
+            <for variable="i" start="0" end="m-1" direction="inc" step="1">
+                <for variable="j" start="0" end="n-1" direction="inc" step="1">
+                    <output expression="&quot;matsinin elementini daxil et&quot;" newline="True"/>
+                    <input variable="A[i*n+j]"/>
+                </for>
+            </for>
+            <for variable="i" start="0" end="m-1" direction="inc" step="1">
+                <for variable="j" start="0" end="n-1" direction="inc" step="1">
+                    <output expression="&quot;ikinci matrisin elementlerini daxil et&quot;" newline="True"/>
+                    <input variable="B[i*n+j]"/>
+                </for>
+            </for>
+            <for variable="i" start="0" end="m-1" direction="inc" step="1">
+                <for variable="j" start="0" end="n-1" direction="inc" step="1">
+                    <assign variable="C[i*n+j]" expression="A[i*N+j]+B[I*N+j]"/>
+                </for>
+            </for>
+            <for variable="i" start="0" end="m-1" direction="inc" step="1">
+                <for variable="j" start="0" end="n-1" direction="inc" step="1">
+                    <output expression="C[i*n+j]&amp;&quot; &quot;" newline="False"/>
+                </for>
+                <output expression="&quot;&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

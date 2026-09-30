@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="lab 1"/>
+        <attribute name="authors" value="royal"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-28 07:36:59 PM"/>
+        <attribute name="created" value="cm95YWw7REVTS1RPUC1VSFRHSE5OOzIwMjYtMDktMjg7MDQ6MDA6NDEgUE07Mjk1Ng=="/>
+        <attribute name="edited" value="cm95YWw7REVTS1RPUC1VSFRHSE5OOzIwMjYtMDktMjg7MDc6MzY6NTkgUE07NDszMDg4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="M, N, i, j" type="Integer" array="False" size=""/>
+            <declare name="A, B" type="Integer" array="True" size="100"/>
+            <output expression="&quot;S&#601;trin sayini daxil edin&quot;" newline="True"/>
+            <input variable="M"/>
+            <output expression="&quot;sutunun sayini daxil edin&quot;" newline="True"/>
+            <input variable="N"/>
+            <for variable="i" start="0" end="M-1" direction="inc" step="1">
+                <for variable="j" start="0" end="N-1" direction="inc" step="1">
+                    <output expression="&quot;ededi daxil et&quot;" newline="True"/>
+                    <input variable="A[i*N+j]"/>
+                </for>
+            </for>
+            <for variable="i" start="0" end="M-1" direction="inc" step="1">
+                <for variable="j" start="0" end="N-1" direction="inc" step="1">
+                    <assign variable="B[j*M+i]" expression="A[i*N+j]"/>
+                </for>
+            </for>
+            <for variable="i" start="0" end="N-1" direction="inc" step="1">
+                <for variable="j" start="0" end="M-1" direction="inc" step="1">
+                    <output expression="B[i*M+j]&amp;&quot; &quot;" newline="False"/>
+                </for>
+                <output expression="&quot;&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
